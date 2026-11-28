@@ -23,8 +23,9 @@ modules:
         - atim/starship
     install:
       packages:
-        - micro
-        - starship
+        - waydroid
+        - chromium
+        - foot
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
